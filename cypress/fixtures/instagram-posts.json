@@ -1,0 +1,39 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "media_type": "IMAGE",
+      "media_url": "https://example.com/image1.jpg",
+      "permalink": "https://instagram.com/p/1",
+      "caption": "Beautiful vintage dress just arrived! Perfect for special occasions. #vintage #dress #thrift #sustainable",
+      "timestamp": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": "2",
+      "media_type": "IMAGE",
+      "media_url": "https://example.com/image2.jpg",
+      "permalink": "https://instagram.com/p/2",
+      "caption": "New leather jacket collection is here! Each piece tells a story. #leather #jacket #vintage #style",
+      "timestamp": "2024-01-14T14:20:00Z"
+    },
+    {
+      "id": "3",
+      "media_type": "IMAGE",
+      "media_url": "https://example.com/image3.jpg",
+      "permalink": "https://instagram.com/p/3",
+      "caption": "Accessories that complete your look! Scarves, bags, and jewelry. #accessories #vintage #fashion",
+      "timestamp": "2024-01-13T09:15:00Z"
+    },
+    {
+      "id": "4",
+      "media_type": "IMAGE",
+      "media_url": "https://example.com/image4.jpg",
+      "permalink": "https://instagram.com/p/4",
+      "caption": "Weekend finds! These pieces won't last long. Come visit us! #weekendfinds #thrift #unique",
+      "timestamp": "2024-01-12T16:45:00Z"
+    }
+  ],
+  "paging": {
+    "next": "https://graph.instagram.com/next-page"
+  }
+}
